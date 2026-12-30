@@ -28,4 +28,4 @@ open. No file, credential, reminder notification, or payment information is
 sent to a server. Use sample information only.
 
 TARANA GUARD
-Open GUARD, add AutoPays in DemoPay, then "Receive bank SMS". No API key. All messages are simulated.
+Open GUARD, add AutoPays in DemoPay, then "Receive bank SMS". All messages are simulated.
