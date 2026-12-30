@@ -1,31 +1,55 @@
-तराना — हर रिकॉर्ड का अपना ठिकाना
-================
+# तराना (Tarana)
 
-HOW TO RUN
-1. Extract the whole ZIP.
-2. Open index.html in a current browser.
-3. Click "UNLOCK YOUR VAULT".
+**हर रिकॉर्ड का अपना ठिकाना** (a place for every record)
 
-SEQUENCE
-1. The wheel turns and the locking bolts retract.
-2. The steel door swings clear and the camera enters the lit archive.
-3. The demo login appears. Use any valid email address and a demo password to see Overview.
+**Team:** Syntax Sages  
+**Theme:** Wildcard
 
-The intro uses original SVG and CSS (vault-scene.js and vault-scene.css),
-with no video download or playback required. Use Skip Animation or
-your system's reduced-motion setting to go straight to the demo login.
-Demo credentials are not sent to a server.
+## Overview
 
-USING THE DEMO
-Filters, search, document previews, the product shelf and passport downloads
-work with the example records. New demo records stay in your browser tab while
-you navigate, wherever the browser allows session storage. If your browser
-blocks storage for file URLs, serve the extracted folder with a local static
-web server for cross-page state. Closing the tab ends the demo session.
+Tarana is a web-based demo vault for keeping records in one place. It includes **Tarana Guard**, a simulated AutoPay and bank SMS walkthrough.
 
-An optional document attachment is available only while the current page is
-open. No file, credential, reminder notification, or payment information is
-sent to a server. Use sample information only.
+## Features
 
-TARANA GUARD
-Open GUARD, add AutoPays in DemoPay, then "Receive bank SMS". All messages are simulated.
+- Animated vault entry built with original SVG and CSS, with a skip option and reduced-motion support
+- Demo login leading to an Overview page
+- Filters, search and document previews
+- Product shelf and passport downloads using example records
+- Add new demo records during a browser session
+- Optional document attachment, available only while the current page is open
+- Tarana Guard: add AutoPays in DemoPay and receive simulated bank SMS messages
+
+## Tech Stack
+
+- HTML, CSS, JavaScript
+- SVG for the vault animation
+- Browser session storage for demo records
+
+## How to Run
+
+1. Clone this repository, or download it as a ZIP and extract it.
+2. Open `index.html` in a current browser.
+3. Click **UNLOCK YOUR VAULT**.
+4. Enter any valid email address and a demo password to see Overview.
+
+If your browser blocks storage for file URLs, run a local server from the project folder:
+
+```bash
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000`.
+
+## Trying Tarana Guard
+
+1. Open **GUARD**.
+2. Add AutoPays in **DemoPay**.
+3. Click **Receive bank SMS**.
+
+All messages are simulated.
+
+## Privacy and Demo Limits
+
+- This is a demo. Please use sample information only.
+- No credential, file, reminder notification or payment information is sent to a server.
+- Closing the tab ends the demo session.
