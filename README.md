@@ -1,4 +1,4 @@
-# तराना · Tarana Guard
+# तराना · Tarana
 
 **हर रिकॉर्ड का अपना ठिकाना**: one record vault that also watches your payments.
 
@@ -6,7 +6,7 @@ Built by **Syntax Sages** for The CodeSolstice (Theme: Wildcard).
 
 [Live prototype](https://tarana-record.vercel.app) · [Demo video](https://drive.google.com/file/d/12yKlrTgch0fd9pCOFbs-vV83EIU5-bh9/view?usp=sharing) · [Presentation](Tarana_Guard_Syntax_Sages.pdf)
 
-> Tarana Guard is a prototype. Bank messages and transactions are simulated.
+> Tarana is a prototype. Bank messages and transactions are simulated.
 
 ## The problem
 
