@@ -4,7 +4,7 @@
 
 Built by **Syntax Sages** for The CodeSolstice (Theme: Wildcard).
 
-[Live prototype](https://tarana-record.vercel.app) · [Demo video](https://drive.google.com/file/d/12yKlrTgch0fd9pCOFbs-vV83EIU5-bh9/view?usp=sharing) · [Presentation](Tarana_Guard_Syntax_Sages.pdf)
+[Live prototype](https://tarana-record.vercel.app) · [Demo video](https://drive.google.com/file/d/12yKlrTgch0fd9pCOFbs-vV83EIU5-bh9/view?usp=sharing) 
 
 > Tarana is a prototype. Bank messages and transactions are simulated.
 
