@@ -2,8 +2,6 @@
 
 **हर रिकॉर्ड का अपना ठिकाना** (a place for every record)
 
-**Team:** Syntax Sages  
-**Theme:** Wildcard
 
 ## Overview
 
