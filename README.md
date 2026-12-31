@@ -1,53 +1,54 @@
-# तराना (Tarana)
+# तराना · Tarana Guard
 
-**हर रिकॉर्ड का अपना ठिकाना** (a place for every record)
+**हर रिकॉर्ड का अपना ठिकाना**: one record vault that also watches your payments.
 
+Built by **Syntax Sages** for The CodeSolstice (Theme: Wildcard).
 
-## Overview
+[Live prototype](https://tarana-record.vercel.app) · [Demo video](https://drive.google.com/file/d/12yKlrTgch0fd9pCOFbs-vV83EIU5-bh9/view?usp=sharing) · [Presentation](Tarana_Guard_Syntax_Sages.pdf)
 
-Tarana is a web-based demo vault for keeping records in one place. It includes **Tarana Guard**, a simulated AutoPay and bank SMS walkthrough.
+> Tarana Guard is a prototype. Bank messages and transactions are simulated.
 
-## Features
+## The problem
 
-- Animated vault entry built with original SVG and CSS, with a skip option and reduced-motion support
-- Demo login leading to an Overview page
-- Filters, search and document previews
-- Product shelf and passport downloads using example records
-- Add new demo records during a browser session
-- Optional document attachment, available only while the current page is open
-- Tarana Guard: add AutoPays in DemoPay and receive simulated bank SMS messages
+Records are kept in one place and payment alerts arrive in another, so unwanted AutoPays, wrong amounts, price rises and tiny test debits can slip by.
 
-## Tech Stack
+## What it does
 
-- HTML, CSS, JavaScript
-- SVG for the vault animation
-- Browser session storage for demo records
+- **AutoPay Watch:** checks each debit against the payments you expect.
+- **Risk rules:** looks for duplicates, bursts and unusual payments, and scores risk from 0 to 100 (Safe, Review, High risk).
+- **Clear alerts:** every alert states its reason.
+- **Bank report draft:** drafts a message to your bank and points you to the 1930 cyber fraud helpline.
+- **Record vault:** documents, invoices, products and subscriptions, with renewal reminders, a dashboard, search and filters.
 
-## How to Run
+## Try it
 
-1. Clone this repository, or download it as a ZIP and extract it.
-2. Open `index.html` in a current browser.
-3. Click **UNLOCK YOUR VAULT**.
-4. Enter any valid email address and a demo password to see Overview.
+1. Open the [live prototype](https://tarana-record.vercel.app).
+2. Add an AutoPay in DemoPay.
+3. Cancel it, then tap **Receive bank SMS**.
+4. See the alert and its reason, then choose **Report fraud**.
 
-If your browser blocks storage for file URLs, run a local server from the project folder:
+## How it works
 
-```bash
-python -m http.server 8000
-```
+`Simulated bank SMS → autopay.js (debit checks) + fraud.js (risk rules) → risk level and alert → bank report draft`
 
-Then open `http://localhost:8000`.
+It runs in the browser with no API. Data is kept in `localStorage` and `sessionStorage`.
 
-## Trying Tarana Guard
+## Tech stack
 
-1. Open **GUARD**.
-2. Add AutoPays in **DemoPay**.
-3. Click **Receive bank SMS**.
+HTML, CSS, JavaScript, SVG · Figma · VS Code and GitHub · Vercel
 
-All messages are simulated.
+## Roadmap
 
-## Privacy and Demo Limits
+- Machine learning on each user's spending pattern
+- Consent-based bank and email links
+- OCR auto-fill, real notifications, a mobile app and regional languages
+- Database, secure login and encrypted storage
 
-- This is a demo. Please use sample information only.
-- No credential, file, reminder notification or payment information is sent to a server.
-- Closing the tab ends the demo session.
+## Team
+
+| Member | Role |
+| --- | --- |
+| Ananya Sharma | UI/UX and frontend |
+| Akshika Trar | Research and testing |
+| Ananya Dahiya | Logic and deployment |
+| Bhavya Aggarwal | UI/UX design |
